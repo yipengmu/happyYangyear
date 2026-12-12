@@ -1,0 +1,16 @@
+.gradle/
+.tools/
+**/build/
+local.properties
+*.jks
+*.keystore
+.DS_Store
+__pycache__/
+*.pyc
+artifacts/*.apk
+artifacts/*.zip
+.env*
+!.env.example
+server/.state/
+server/.test-state/
+

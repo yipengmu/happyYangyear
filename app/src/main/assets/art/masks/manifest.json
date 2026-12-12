@@ -1,0 +1,29 @@
+{
+  "white": {
+    "source_sha256": "dd58373fed22834b9918c8d66aeadf7fce0c28535ea3244c42bcb614352637f8",
+    "size": [
+      1199,
+      1312
+    ],
+    "mask_pixels": 309856,
+    "method": "svg-part-guide + source-alpha/material + inward-feather"
+  },
+  "red": {
+    "source_sha256": "2eb6e552317f2918a27f4d5230545e75b4de8b1131a93f64e15747879747f2a6",
+    "size": [
+      1199,
+      1312
+    ],
+    "mask_pixels": 150217,
+    "method": "svg-part-guide + source-alpha/material + inward-feather"
+  },
+  "blue": {
+    "source_sha256": "d563924e0090b2d49f68fb2f91d8982bcc3a7b490620fc5623386a25ec0c9c1c",
+    "size": [
+      1199,
+      1312
+    ],
+    "mask_pixels": 136009,
+    "method": "svg-part-guide + source-alpha/material + inward-feather"
+  }
+}

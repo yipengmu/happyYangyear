@@ -1,0 +1,114 @@
+[
+  {
+    "id": "dino",
+    "name": "小恐龙探险家",
+    "theme": "恐龙探险",
+    "path": "art/outfits/dino.png",
+    "rig": {
+      "lx": 0.3951,
+      "ly": 0.2948,
+      "rx": 0.6011,
+      "ry": 0.2945,
+      "mx": 0.5,
+      "my": 0.35
+    }
+  },
+  {
+    "id": "space",
+    "name": "星际小宇航员",
+    "theme": "太空旅行",
+    "path": "art/outfits/space.png",
+    "rig": {
+      "lx": 0.3932,
+      "ly": 0.2933,
+      "rx": 0.5986,
+      "ry": 0.2932,
+      "mx": 0.5,
+      "my": 0.35
+    }
+  },
+  {
+    "id": "truck",
+    "name": "工程车小队长",
+    "theme": "工程车队",
+    "path": "art/outfits/truck.png",
+    "rig": {
+      "lx": 0.3957,
+      "ly": 0.2945,
+      "rx": 0.6018,
+      "ry": 0.2943,
+      "mx": 0.5,
+      "my": 0.35
+    }
+  },
+  {
+    "id": "ocean",
+    "name": "海洋小水手",
+    "theme": "海洋伙伴",
+    "path": "art/outfits/ocean.png",
+    "rig": {
+      "lx": 0.3952,
+      "ly": 0.2937,
+      "rx": 0.6009,
+      "ry": 0.2936,
+      "mx": 0.5,
+      "my": 0.35
+    }
+  },
+  {
+    "id": "rainbow",
+    "name": "彩虹糖果屋",
+    "theme": "彩虹幻想",
+    "path": "art/outfits/rainbow.png",
+    "rig": {
+      "lx": 0.3952,
+      "ly": 0.2939,
+      "rx": 0.6014,
+      "ry": 0.2936,
+      "mx": 0.5,
+      "my": 0.35
+    }
+  },
+  {
+    "id": "hero",
+    "name": "勇气小超人",
+    "theme": "超级英雄",
+    "path": "art/outfits/hero.png",
+    "rig": {
+      "lx": 0.3957,
+      "ly": 0.2942,
+      "rx": 0.6016,
+      "ry": 0.2941,
+      "mx": 0.5,
+      "my": 0.35
+    }
+  },
+  {
+    "id": "plum",
+    "name": "红梅新衣",
+    "theme": "新年祝福",
+    "path": "art/sheep-red.png",
+    "rig": {
+      "lx": 0.397,
+      "ly": 0.294,
+      "rx": 0.605,
+      "ry": 0.294,
+      "mx": 0.5,
+      "my": 0.35
+    }
+  },
+  {
+    "id": "wings",
+    "name": "星星翅膀",
+    "theme": "星光幻想",
+    "path": "art/sheep-blue.png",
+    "rig": {
+      "lx": 0.397,
+      "ly": 0.294,
+      "rx": 0.605,
+      "ry": 0.294,
+      "mx": 0.5,
+      "my": 0.35
+    }
+  }
+]
